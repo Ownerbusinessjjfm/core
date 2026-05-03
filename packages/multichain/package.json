@@ -52,7 +52,7 @@
     "@metamask/eth-json-rpc-filters": "^9.0.0",
     "@metamask/rpc-errors": "^7.0.2",
     "@metamask/utils": "^11.0.1",
-    "lodash": "^4.17.21"
+    "lodash": "^4.18.1"
   },
   "devDependencies": {
     "@metamask/auto-changelog": "^3.4.4",
